@@ -22,20 +22,12 @@ No JavaScript. Just HTML, Tailwind and custom keyframe animations. ✨
 
 ## 🖼️ Preview
 
-<!--
-Add a screenshot at src/images/preview.png, then delete the two comment lines
-that wrap the block below (the opening and closing comment markers).
-
-<p align="center">
-  <img src="src/images/preview.png" alt="Developer portfolio preview" width="100%">
-</p>
--->
 
 ---
 
 ## 🔗 Demo
 
-👉 [**Live Demo**](https://mohammadtakali.github.io/developer-portfolio-tailwind/)
+👉 [**Live Demo**]( https://mohammadtakali.github.io/developer-portfolio-tailwind/)
 
 ---
 
