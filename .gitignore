@@ -1,0 +1,39 @@
+# ── Dependencies ──
+node_modules/
+
+# ── Stray empty file created by a mistyped npx command ──
+/npx
+
+# ── Logs ──
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Environment / secrets ──
+.env
+.env.*
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editors / IDEs ──
+.vscode/
+.idea/
+*.swp
+*.sublime-workspace
+
+# ── Cache / temp / backup ──
+.cache/
+.tmp/
+*.tmp
+*.bak
+*~
+
+# ── Notes ──
+# package-lock.json is NOT ignored on purpose: commit it for reproducible installs.
+# src/css/output.css is NOT ignored on purpose: the live demo serves the compiled
+# Tailwind CSS straight from the repository.
