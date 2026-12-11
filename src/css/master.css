@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer components {
+    .HeaderButtons {
+        @apply border border-white/25 rounded-[5px] p-1.5 px-2.5 h-fit w-fit bg-white/10;
+    }
+
+    .herobox {
+        @apply h-20 w-50 rounded-[10px] border bg-[#1e293b] absolute p-2 py-5 border-[#c084fc61] text-white shadow-[0_0_15px_1px_#1e293b] animate-[bounce_1s_ease-in-out_alternate_infinite] hover:border-[#c084fc] hover:shadow-[0px_0px_30px_1px_#c084fc61] duration-500
+    }
+
+.greybox{
+    @apply min-w-full md:min-w-0 flex-1 md:h-40 border border-white/25 bg-[#1e293b] p-8 rounded-[10px] *:w-full *:nth-[2]:text-[13px] 
+}
+.developerbox{
+    @apply hover:border-[#c084fc] duration-200 hover:translate-x-2 /*first child */ *:nth-[1]:my-4 *:nth-[1]:items-center *:nth-[1]:*:nth-[1]:text-[#c084fc] *:nth-[1]:*:nth-[1]:font-bold *:nth-[1]:*:nth-[2]:text-white *:nth-[1]:*:nth-[2]:bg-linear-[90deg,#c084fc,#a78bfa,#67e8f9] *:nth-[1]:*:nth-[2]:py-1 *:nth-[1]:*:nth-[2]:px-3.25 *:nth-[1]:*:nth-[2]:rounded-full *:nth-[2]:text-[#67e8f9] /*second child */ *:nth-[2]:my-4 *:nth-[2]:font-bold *:nth-[2]:text-[25px] /*third child */ *:nth-[3]:my-4 *:nth-[3]:text-[#c084fc] *:nth-[3]:font-bold *:nth-[3]:text-[14px] /*forth child*/ *:nth-[4]:my-4 *:nth-[4]:text-[#cbd5e1] *:nth-[4]:text-[15px] /*fifth child*/ *:nth-[5]:bg-[#020617] *:nth-[5]:border-l-2 *:nth-[5]:border-l-[#c084fc] *:nth-[5]:w-full *:nth-[5]:rounded-[10px] *:nth-[5]:*:text-[#e5e7eb] *:nth-[5]:leading-10.5 *:nth-[5]:p-5.5 *:nth-[5]:text-[14px] /*sixth child*/ *:nth-[6]:w-[70%] *:nth-[6]:flex-wrap *:nth-[6]:my-10 *:nth-[6]:flex *:nth-[6]:gap-2.5 *:nth-[6]:*:p-2.5 *:nth-[6]:*:rounded-[10px] *:nth-[6]:*:bg-[#020617] *:nth-[6]:*:border *:nth-[6]:*:border-white/25 *:nth-[6]:*:text-[#c084fc] *:nth-[6]:*:font-bold *:nth-[6]:*:text-[13px]
+}
+}
+
+@layer utilities {
+    .animeSpanHeader {
+        @apply text-[30px] text-gray-500/5 absolute;
+    }
+
+    .row {
+        @apply flex flex-wrap w-full;
+    }
+
+    .padding {
+        @apply px-6.25 xl:px-12.5;
+    }
+
+    .textgradient {
+        @apply text-transparent bg-clip-text bg-linear-[90deg,#c084fc,#a78bfa,#67e8f9] font-bold;
+    }
+    .headerbuttons{
+        @apply w-full md:w-45 h-15 border-[#c084fc] border-2 rounded-[10px] flex items-center justify-center text-[15px] font-bold;
+    }
+    .heroIcons{
+         @apply border border-white/25 rounded-[15px]  bg-white/10 w-12.5 h-12.5 hover:border-[#c084fc] duration-200
+    }
+}
+
+@layer base {
+    body {
+        font-family: "Commissioner", sans-serif;
+    }
+}
+
+
+
+@theme {
+    --font-ffa: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+@keyframes animespanheader {
+    to {
+        bottom: 900px;
+    }
+}
+@keyframes orbit {
+    to {
+        transform: rotate(360deg);
+    }
+}
