@@ -22,6 +22,25 @@ No JavaScript. Just HTML, Tailwind and custom keyframe animations. ✨
 
 ## 🖼️ Preview
 
+<p align="center">
+  <img src="preview/preview1.png" alt="Hero section with floating skill cards" width="100%">
+</p>
+
+<p align="center">
+  <img src="preview/preview2.png" alt="About section with stats and code-style card" width="100%">
+</p>
+
+<p align="center">
+  <img src="preview/preview3.png" alt="Experience timeline card" width="100%">
+</p>
+
+<p align="center">
+  <img src="preview/preview4.png" alt="Contact section with form" width="100%">
+</p>
+
+<p align="center">
+  <img src="preview/preview5.png" alt="Orbit footer with social icons" width="100%">
+</p>
 
 ---
 
